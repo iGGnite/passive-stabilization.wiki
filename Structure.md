@@ -1,3 +1,3 @@
-This is the initial structure of the software
+This is the initial structure of the software. The CubeSat object contains the mass and geometry characteristics, and the simulation contains the environmental settings (atm density, no of particles, etc.) plus the runtime and step size. Calculations are performed as indicated in this primitive the flowchart
 
-![Software_v1 0](https://github.com/user-attachments/assets/31bb00d4-bc63-4840-abf5-6b5522b5e1a1)
+![Software_v1 1](https://github.com/user-attachments/assets/bc0370f4-cc01-4260-bec3-6f697f1bc65d)
