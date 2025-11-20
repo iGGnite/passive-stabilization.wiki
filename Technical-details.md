@@ -1,5 +1,5 @@
 ### CubeSat Generation
-
+To be written...
 
 ### Particle generation
 Particles are generated in a plane normal to the incoming particles. The smaller we can make this plane, the better. For this reason, we calculate a 'geometric center', on which we will center the origin of the normal plane. We place it on the body x-axis, at the midpoint between the front plane and the furthest vertex on the rear panels, all along the x-axis. We then calculate the maximum distance of any vertex in the entire body to this point. This will define one dimension of the 'shadow plane'. The second dimension is the maximum distance of any given particle from the body longitudinal axis. Using these two parameters, a plane centered at the 'geometric center' can be rotated in any direction to contain the entire CubeSat body within its outline. The orientation of this plane is done by aligning the x-axis of the shadow plane as much as possible with the body frame x-axis. The generated setup is shown here:
