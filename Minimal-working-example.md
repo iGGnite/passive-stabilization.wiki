@@ -4,6 +4,7 @@ The Satellite object is initialised with the `sim.create_cubesat()` command. NB:
 
 $$\dot\omega = I^{-1}\left(M - \omega \times(I\omega)\right)$$
 
+To install dependencies please run `pip install -r requirements.txt` in your terminal.
 An example file is given here:
 
 ```
